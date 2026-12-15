@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { cloudinaryUrl, cloudinarySrcset } from '$lib/cloudinary';
+	import { cloudinaryUrl, cloudinarySrcset } from '#lib/cloudinary.js';
 
 	interface Props {
 		publicId: string;

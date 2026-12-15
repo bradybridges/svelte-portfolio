@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import { projects } from '$lib/projects';
+	import { projects } from '#lib/projects.js';
 	import Icon from '@iconify/svelte';
 	import Heading from './Heading.svelte';
 	import Image from './Image.svelte';
@@ -21,7 +21,7 @@
 		project.position ? positionClass[project.position] : 'object-center'
 	].join(' ')}
 
-	{@const projectPageUrl = resolve(`/projects/${project.slug}`)}
+	{@const projectPageUrl = resolve(`projects/${project.slug}`)}
 
 	{#if !project.hidden}
 		<div
