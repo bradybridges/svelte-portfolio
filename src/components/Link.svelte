@@ -24,7 +24,9 @@
 </script>
 
 {#if !linkButton}
-	{@const designClasses = secondaryStyles ? 'hover:text-emerald-600 dark:hover:text-emerald-400' : 'hover:text-cyan-600 dark:hover:text-cyan-400'}
+	{@const designClasses = secondaryStyles
+		? 'hover:text-emerald-600 dark:hover:text-emerald-400'
+		: 'hover:text-cyan-600 dark:hover:text-cyan-400'}
 
 	<a
 		href={url}

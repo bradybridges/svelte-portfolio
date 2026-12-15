@@ -1,5 +1,5 @@
 import type { PageServerLoad } from './$types';
-import { projects } from '$lib/projects';
+import { projects } from '#lib/projects.js';
 import { error } from '@sveltejs/kit';
 
 export const load: PageServerLoad = ({ params }) => {

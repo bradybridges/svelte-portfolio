@@ -1,6 +1,0 @@
-[phases.setup]
-nixpkgsArchive = "27739e8d15bda117a03fab242c5f867be692a39a"
-nixPkgs = ["nodejs_22", "npm-9_x"]
-
-[start]
-cmd = "node build/index.js"
